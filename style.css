@@ -1,0 +1,42 @@
+/* Custom resets and base additions to supplement the framework */
+body {
+    min-height: 100vh;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Custom styling rules requested in feature-style */
+.custom-header {
+    background-color: #2563eb; /* Royal blue brand color */
+}
+
+.custom-header h1 {
+    color: #ffffff;
+    letter-spacing: 0.05em;
+}
+
+.custom-nav-link {
+    color: #e2e8f0 !important;
+    font-weight: 500;
+    transition: color 0.2s ease-in-out;
+}
+
+.custom-nav-link:hover {
+    color: #ffffff !important;
+}
+
+.max-width-container {
+    max-width: 850px;
+}
+
+.custom-footer {
+    background-color: #0f172a; /* Deep slate background */
+    color: #94a3b8;
+    border-color: #1e293b !important;
+}
+
+/* Mobile-first layout adjustment overrides */
+@media (min-width: 576px) {
+    .sm-row-custom {
+        flex-direction: row !important;
+    }
+}
